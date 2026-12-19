@@ -15,7 +15,7 @@ export function ElementMenu({ libelle, icone, actif, onClick }) {
       }
     >
       <Icone className="h-5 w-5 shrink-0" aria-hidden="true" />
-      <span>{libelle}</span>
+      <span className="font-mono">{libelle}</span>
     </button>
   );
 }
